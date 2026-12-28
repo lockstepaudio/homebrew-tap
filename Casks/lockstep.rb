@@ -1,6 +1,6 @@
 cask "lockstep" do
-  version "1.0"
-  sha256 "403562b7be34a30be2edc8a24272cbd9fc9f64157f9cbbc9020011ddb515a65e"
+  version "1.1"
+  sha256 "654a04af2986a18543e367e4671331a6940a0ab016e8c942dfddbe59011dbdd4"
 
   url "https://updates.lockstepaudio.com/Lockstep-#{version}.dmg"
   name "Lockstep"
